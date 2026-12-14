@@ -44,5 +44,3 @@ A partir de las pantallas visibles en el emulador, la aplicación incluye tres s
 * Permisos declarados en `AndroidManifest.xml` (por ejemplo, acceso a internet o almacenamiento para descargas) y configuración de red/HTTPS.
 * Instrucciones de instalación, licencia y autores/equipo de desarrollo.
 ```[cite: 1, 2, 3]
-
-Solo asegúrate de que `Revistas.jpeg`, `Ediciones.jpeg` y `Articulos.jpeg` estén en la raíz de tu repositorio (o ajusta su ruta relativa en la tabla si los guardas en una carpeta como `screenshots/`).
