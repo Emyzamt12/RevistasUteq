@@ -37,8 +37,6 @@ A partir de las pantallas visibles en el emulador, la aplicación incluye tres s
 
 ---
 
-## Por completar en este README
-
 * Lenguaje principal (`Kotlin` o `Java`) y arquitectura utilizada.
 * Fuente de datos / API o sistema OJS (Open Journal Systems) de donde se obtienen revistas, ediciones, PDFs y vistas HTML.
 * Permisos declarados en `AndroidManifest.xml` (por ejemplo, acceso a internet o almacenamiento para descargas) y configuración de red/HTTPS.
