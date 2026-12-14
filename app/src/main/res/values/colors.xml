@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_green">#0E522C</color>
+    <color name="primary_green_dark">#08381D</color>
+    <color name="primary_green_light">#1B6B3D</color>
+    <color name="accent_gold">#F5B800</color>
+    <color name="bg_main">#F5F8F5</color>
+    <color name="chip_bg">#E2F0E7</color>
+    <color name="chip_text">#0E522C</color>
+    <color name="card_stroke">#DFEAE2</color>
+    <color name="text_title">#111E16</color>
+    <color name="text_body">#3E4F44</color>
+    <color name="text_muted">#6E8074</color>
+</resources>
